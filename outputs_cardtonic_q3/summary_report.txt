@@ -1,0 +1,19 @@
+Cardtonic Instagram Q3 — Sentiment Analysis Report
+=======================================================
+Generated on: 2025-10-06 14:26:56
+Total Comments: 1502
+Weighted Sentiment Avg: 0.197
+
+Positive  : 455 (30.29%)
+Neutral   : 946 (62.98%)
+Negative  : 101 (6.72%)
+
+Top Positive Comments:
+  + irabor_77: Best of the best ???????? (0.89)
+  + fa.vour5228: I hope I win, I hope my portfolio website I put in the form amazes you guys (0.89)
+  + d_major_is_here: I'm delighted to receive a congratulatory message from my email, just like I have never seen one before. I wish everyone (0.88)
+
+Top Negative Comments:
+  - christiana0615: Worst app ever ?? (-0.72)
+  - christiana0615: Worst app ever ?? (-0.72)
+  - donpuxxo: Im seeking to understand the basis of your 3 reject card cancellations, I do not believe your card services providers c (-0.63)
